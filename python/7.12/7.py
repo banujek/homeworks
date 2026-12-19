@@ -7,5 +7,4 @@ def func(a):
         return True
     else:
         return False
-
 print(func(123420))
